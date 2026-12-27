@@ -18,3 +18,7 @@ LyricsDigger is a light-weight application for your Android DAP/phone for search
 <p style="font-size: 20px">
     3. Downloads the lyric file and puts it beside your song file with the same file name.
 </p>
+
+# Sources
+lrc.red
+lrclib.net
