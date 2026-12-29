@@ -6,18 +6,7 @@
 </p>
 
 <h3 align="center">
-LyricsDigger is a light-weight application for your Android DAP/phone for searching eLRC or LRC for your music library easliy.</h3>
-
-# How it works
-<p style="font-size: 20px">
-    1. It searches through your library.
-</p>
-<p style="font-size: 20px">
-    2. Find the lyrics online.
-</p>
-<p style="font-size: 20px">
-    3. Downloads the lyric file and puts it beside your song file with the same file name.
-</p>
+LyricsDigger is a light-weight application for your Android DAP/phone for searching eLRC or LRC for your music library easliy with my custom json parser.</h3>
 
 # Sources
 lrc.red
